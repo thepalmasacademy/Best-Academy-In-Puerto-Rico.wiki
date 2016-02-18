@@ -1,0 +1,6 @@
+Welcome to the [Schools In Puerto Rico That Speaks English](http://thepalmasacademy.com/)
+
+
+The Academy is a non-profit, non-sectarian institution incorporated under the laws of Puerto Rico and  governed by an independent Board of Trustees. Our mission is to provide an excellent education in a  safe, positive, and supportive environment that will foster scholarship, creativity, self-discipline,  independent thinking, and leadership and promote values for living in a culturally diverse world.
+
+The Palmas Academy institutional commitment is to guide students from early childhood to a full college preparatory educational oriented to community service and lifelong learning. The community support for this magnificent educational endeavor is evidenced by the increased enrollments on a yearly basis. TPA is accredited by the Middle State, CADIE, and authorized by the General Council of Education. For more information, you may contact 787-850-9120 to schedule an appointment for orientation and campus tour.
